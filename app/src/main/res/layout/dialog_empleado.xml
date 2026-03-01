@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/tvDialogTitulo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Datos del Empleado"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <EditText
+            android:id="@+id/etDialogDocumento"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="DNI (8) o RUC (11)"
+            android:inputType="number"
+            android:maxLength="11"
+            android:maxLines="1"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etDialogNombres"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nombres"/>
+
+        <EditText
+            android:id="@+id/etDialogApellidos"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Apellidos"/>
+
+        <EditText
+            android:id="@+id/etDialogEmail"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Email"
+            android:inputType="textEmailAddress"/>
+
+        <EditText
+            android:id="@+id/etDialogPass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Nueva Contraseña (Opcional)"
+            android:inputType="textPassword"
+            android:layout_marginBottom="8dp"/>
+
+        <EditText
+            android:id="@+id/etDialogConfirmaPass"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Confirmar Contraseña"
+            android:inputType="textPassword"
+            android:layout_marginBottom="16dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Rol en el Sistema:"
+            android:layout_marginBottom="4dp"/>
+
+        <Spinner
+            android:id="@+id/spDialogRol"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="10dp"/>
+        <Button
+            android:id="@+id/btnDialogGuardar"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:text="Guardar Cambios"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/hotel_primary"
+            android:textColor="@color/white"/>
+
+    </LinearLayout>
+</ScrollView>

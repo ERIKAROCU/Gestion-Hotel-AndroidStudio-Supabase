@@ -1,0 +1,10 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="hotel_primary">#1565C0</color>
+    <color name="hotel_background">#F0F2F5</color>
+    <color name="hotel_card_bg">#FFFFFF</color>
+    <color name="text_primary">#263238</color>
+    <color name="text_secondary">#78909C</color>
+</resources>
